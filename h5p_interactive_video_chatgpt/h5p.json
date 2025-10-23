@@ -1,0 +1,13 @@
+{
+  "title": "Introducción a la IA: Video Interactivo con ChatGPT",
+  "language": "es",
+  "mainLibrary": "H5P.InteractiveVideo",
+  "embedTypes": ["div"],
+  "preloadedDependencies": [
+    {"machineName": "H5P.InteractiveVideo", "majorVersion": 1, "minorVersion": 22},
+    {"machineName": "H5P.Video", "majorVersion": 1, "minorVersion": 5},
+    {"machineName": "H5P.SingleChoiceSet", "majorVersion": 1, "minorVersion": 11},
+    {"machineName": "H5P.TrueFalse", "majorVersion": 1, "minorVersion": 6},
+    {"machineName": "H5P.MultiChoice", "majorVersion": 1, "minorVersion": 14}
+  ]
+}

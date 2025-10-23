@@ -1,0 +1,96 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "files": [
+        {"path": "https://www.youtube.com/watch?v=JTxsNm9IdYU", "mime": "video/youtube"}
+      ],
+      "startTime": 0,
+      "title": "Introducción a ChatGPT"
+    },
+    "bookmarks": [
+      {"startTime": 0, "label": "Introducción"},
+      {"startTime": 30, "label": "¿Qué es ChatGPT?"},
+      {"startTime": 90, "label": "Aplicaciones"}
+    ],
+    "assets": [
+      {
+        "action": {
+          "library": "H5P.SingleChoiceSet 1.11",
+          "params": {
+            "behaviour": {"autoContinue": false},
+            "questions": [
+              {
+                "question": "¿Qué es ChatGPT?",
+                "answers": [
+                  {"text": "Un modelo de lenguaje conversacional", "correct": true},
+                  {"text": "Un sistema gestor de bases de datos", "correct": false},
+                  {"text": "Un navegador web", "correct": false}
+                ]
+              }
+            ]
+          },
+          "subContentId": "c6a2b0d1-1a7b-4c50-9d61-3e7b7f3f9a11"
+        },
+        "x": 52,
+        "y": 38,
+        "width": 36,
+        "height": 36,
+        "displayType": "button",
+        "label": "Pregunta 1",
+        "pause": true,
+        "in": 30,
+        "out": 50
+      },
+      {
+        "action": {
+          "library": "H5P.TrueFalse 1.6",
+          "params": {
+            "question": "ChatGPT puede generar textos coherentes a partir de un prompt.",
+            "correct": true,
+            "behaviour": {"autoContinue": false}
+          },
+          "subContentId": "5b4e0f0a-3f1d-4da6-8a66-8d9a9f7a2b22"
+        },
+        "x": 60,
+        "y": 48,
+        "width": 36,
+        "height": 30,
+        "displayType": "button",
+        "label": "Verdadero/Falso",
+        "pause": true,
+        "in": 95,
+        "out": 115
+      },
+      {
+        "action": {
+          "library": "H5P.MultiChoice 1.14",
+          "params": {
+            "question": "Selecciona usos educativos apropiados de ChatGPT:",
+            "answers": [
+              {"text": "Borradores de ensayos o resúmenes", "correct": true},
+              {"text": "Generar ideas para proyectos", "correct": true},
+              {"text": "Copiar trabajos sin citar", "correct": false},
+              {"text": "Explicar conceptos con ejemplos", "correct": true}
+            ],
+            "behaviour": {"autoContinue": false, "randomAnswers": false}
+          },
+          "subContentId": "9a7b3c6e-2c54-4e14-9e9f-2f1c9b8d3c33"
+        },
+        "x": 40,
+        "y": 52,
+        "width": 40,
+        "height": 35,
+        "displayType": "button",
+        "label": "Pregunta múltiple",
+        "pause": true,
+        "in": 150,
+        "out": 175
+      }
+    ],
+    "ui": {
+      "controls": true,
+      "disableSeek": false,
+      "hideInteractionHints": false
+    }
+  }
+}
