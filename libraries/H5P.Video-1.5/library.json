@@ -1,0 +1,78 @@
+{
+  "title": "Video",
+  "majorVersion": 1,
+  "minorVersion": 5,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.Video",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/video.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/video.css"
+    }
+  ],
+  "semantics": [
+    {
+      "name": "sources",
+      "type": "list",
+      "label": "Video sources",
+      "entity": "source",
+      "importance": "high",
+      "field": {
+        "name": "source",
+        "type": "group",
+        "fields": [
+          {
+            "name": "path",
+            "type": "text",
+            "label": "Path",
+            "importance": "high"
+          },
+          {
+            "name": "mime",
+            "type": "text",
+            "label": "MIME type",
+            "importance": "high"
+          }
+        ]
+      }
+    },
+    {
+      "name": "startScreenOptions",
+      "type": "group",
+      "label": "Start screen options",
+      "importance": "low",
+      "fields": [
+        {
+          "name": "title",
+          "type": "text",
+          "label": "Title",
+          "importance": "high"
+        },
+        {
+          "name": "hideStartTitle",
+          "type": "boolean",
+          "label": "Hide start title",
+          "default": false
+        },
+        {
+          "name": "shortStartDescription",
+          "type": "text",
+          "label": "Short start description",
+          "importance": "medium"
+        },
+        {
+          "name": "poster",
+          "type": "image",
+          "label": "Poster image",
+          "importance": "low"
+        }
+      ]
+    }
+  ]
+}

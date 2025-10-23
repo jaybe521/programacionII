@@ -1,0 +1,154 @@
+{
+  "interactiveVideo": {
+    "video": {
+      "sources": [
+        {
+          "mime": "video/mp4",
+          "path": "video_intro_ia.mp4"
+        }
+      ],
+      "startScreenOptions": {
+        "title": "Introducción a la Inteligencia Artificial",
+        "hideStartTitle": false,
+        "shortStartDescription": "Explora los conceptos fundamentales de la IA con ejemplos prácticos de ChatGPT",
+        "poster": "poster_ia.jpg"
+      }
+    },
+    "interactions": [
+      {
+        "library": "H5P.SingleChoiceSet",
+        "params": {
+          "choices": [
+            {
+              "text": "Inteligencia Artificial",
+              "correct": true
+            },
+            {
+              "text": "Inteligencia Humana",
+              "correct": false
+            },
+            {
+              "text": "Inteligencia Natural",
+              "correct": false
+            }
+          ],
+          "question": "¿Qué significa IA?",
+          "behaviour": {
+            "timeout": 30,
+            "showSolutionsMessage": "¡Correcto! IA significa Inteligencia Artificial.",
+            "retry": true
+          }
+        },
+        "subContentId": "sc1",
+        "action": {
+          "library": "H5P.GoToSlide",
+          "params": {
+            "slideNumber": 1
+          }
+        }
+      },
+      {
+        "library": "H5P.SingleChoiceSet",
+        "params": {
+          "choices": [
+            {
+              "text": "ChatGPT es un modelo de lenguaje",
+              "correct": true
+            },
+            {
+              "text": "ChatGPT es un robot físico",
+              "correct": false
+            },
+            {
+              "text": "ChatGPT es una base de datos",
+              "correct": false
+            }
+          ],
+          "question": "¿Qué es ChatGPT?",
+          "behaviour": {
+            "timeout": 30,
+            "showSolutionsMessage": "¡Exacto! ChatGPT es un modelo de lenguaje de gran escala.",
+            "retry": true
+          }
+        },
+        "subContentId": "sc2",
+        "action": {
+          "library": "H5P.GoToSlide",
+          "params": {
+            "slideNumber": 2
+          }
+        }
+      },
+      {
+        "library": "H5P.SingleChoiceSet",
+        "params": {
+          "choices": [
+            {
+              "text": "Machine Learning, Deep Learning y Procesamiento de Lenguaje Natural",
+              "correct": true
+            },
+            {
+              "text": "Solo Machine Learning",
+              "correct": false
+            },
+            {
+              "text": "Solo Deep Learning",
+              "correct": false
+            }
+          ],
+          "question": "¿Cuáles son las principales áreas de la IA?",
+          "behaviour": {
+            "timeout": 30,
+            "showSolutionsMessage": "¡Perfecto! La IA incluye Machine Learning, Deep Learning y PLN.",
+            "retry": true
+          }
+        },
+        "subContentId": "sc3",
+        "action": {
+          "library": "H5P.GoToSlide",
+          "params": {
+            "slideNumber": 3
+          }
+        }
+      }
+    ],
+    "summary": {
+      "task": {
+        "library": "H5P.Summary",
+        "params": {
+          "intro": "¡Excelente trabajo! Has completado la introducción a la Inteligencia Artificial.",
+          "summaries": [
+            {
+              "subContentId": "summary1",
+              "statement": "La IA es la capacidad de las máquinas para realizar tareas que normalmente requieren inteligencia humana.",
+              "subContent": {
+                "library": "H5P.Text",
+                "params": {
+                  "text": "La Inteligencia Artificial (IA) se refiere a la capacidad de las máquinas para realizar tareas que normalmente requieren inteligencia humana, como el reconocimiento de patrones, la toma de decisiones y el procesamiento del lenguaje natural."
+                }
+              }
+            },
+            {
+              "subContentId": "summary2",
+              "statement": "ChatGPT es un ejemplo de modelo de lenguaje de gran escala que utiliza técnicas de IA.",
+              "subContent": {
+                "library": "H5P.Text",
+                "params": {
+                  "text": "ChatGPT es un modelo de lenguaje de gran escala desarrollado por OpenAI que utiliza técnicas de Machine Learning y Deep Learning para generar texto coherente y contextualmente relevante."
+                }
+              }
+            }
+          ]
+        }
+      }
+    },
+    "textTracks": [
+      {
+        "label": "Español",
+        "kind": "subtitles",
+        "srcLang": "es",
+        "src": "subtitles_es.vtt"
+      }
+    ]
+  }
+}

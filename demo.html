@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Demo - Introducción a la IA - Interactive Video</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            margin: 0;
+            padding: 20px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+        }
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            overflow: hidden;
+        }
+        .header {
+            background: linear-gradient(135deg, #007bff 0%, #0056b3 100%);
+            color: white;
+            padding: 30px;
+            text-align: center;
+        }
+        .header h1 {
+            margin: 0;
+            font-size: 2.5em;
+            font-weight: bold;
+        }
+        .header p {
+            margin: 10px 0 0 0;
+            font-size: 1.2em;
+            opacity: 0.9;
+        }
+        .content {
+            padding: 40px;
+        }
+        .video-demo {
+            background: #000;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            text-align: center;
+        }
+        .video-placeholder {
+            background: #333;
+            color: white;
+            padding: 60px;
+            border-radius: 8px;
+            font-size: 18px;
+        }
+        .questions-demo {
+            margin: 30px 0;
+        }
+        .question {
+            background: #f8f9fa;
+            border: 2px solid #e9ecef;
+            border-radius: 8px;
+            padding: 20px;
+            margin: 20px 0;
+            transition: all 0.3s ease;
+        }
+        .question:hover {
+            border-color: #007bff;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+        }
+        .question h3 {
+            color: #333;
+            margin: 0 0 15px 0;
+        }
+        .choices {
+            display: flex;
+            flex-direction: column;
+            gap: 10px;
+        }
+        .choice {
+            background: white;
+            border: 2px solid #e9ecef;
+            border-radius: 6px;
+            padding: 12px 16px;
+            cursor: pointer;
+            transition: all 0.2s ease;
+        }
+        .choice:hover {
+            background: #e9ecef;
+            border-color: #007bff;
+        }
+        .choice.correct {
+            background: #d4edda;
+            border-color: #28a745;
+            color: #155724;
+        }
+        .choice.incorrect {
+            background: #f8d7da;
+            border-color: #dc3545;
+            color: #721c24;
+        }
+        .features {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+            gap: 20px;
+            margin: 30px 0;
+        }
+        .feature {
+            background: #f8f9fa;
+            padding: 20px;
+            border-radius: 8px;
+            border-left: 4px solid #007bff;
+        }
+        .feature h3 {
+            color: #007bff;
+            margin: 0 0 10px 0;
+        }
+        .download-section {
+            background: #e3f2fd;
+            padding: 30px;
+            border-radius: 8px;
+            text-align: center;
+            margin: 30px 0;
+        }
+        .download-btn {
+            background: #007bff;
+            color: white;
+            border: none;
+            padding: 15px 30px;
+            border-radius: 6px;
+            font-size: 16px;
+            cursor: pointer;
+            text-decoration: none;
+            display: inline-block;
+            margin: 10px;
+            transition: background 0.3s ease;
+        }
+        .download-btn:hover {
+            background: #0056b3;
+        }
+        .footer {
+            background: #333;
+            color: white;
+            padding: 20px;
+            text-align: center;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>🎓 Introducción a la Inteligencia Artificial</h1>
+            <p>Interactive Video H5P para Moodle</p>
+        </div>
+        
+        <div class="content">
+            <div class="video-demo">
+                <h2>📹 Video Interactivo</h2>
+                <div class="video-placeholder">
+                    🎬 Aquí se reproduciría el video de introducción a la IA<br>
+                    <small>Duración: 1-2 minutos | Incluye subtítulos en español</small>
+                </div>
+            </div>
+
+            <div class="questions-demo">
+                <h2>❓ Preguntas Interactivas</h2>
+                
+                <div class="question">
+                    <h3>1. ¿Qué significa IA?</h3>
+                    <div class="choices">
+                        <div class="choice correct">✅ Inteligencia Artificial</div>
+                        <div class="choice">❌ Inteligencia Humana</div>
+                        <div class="choice">❌ Inteligencia Natural</div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>2. ¿Qué es ChatGPT?</h3>
+                    <div class="choices">
+                        <div class="choice correct">✅ ChatGPT es un modelo de lenguaje</div>
+                        <div class="choice">❌ ChatGPT es un robot físico</div>
+                        <div class="choice">❌ ChatGPT es una base de datos</div>
+                    </div>
+                </div>
+
+                <div class="question">
+                    <h3>3. ¿Cuáles son las principales áreas de la IA?</h3>
+                    <div class="choices">
+                        <div class="choice correct">✅ Machine Learning, Deep Learning y Procesamiento de Lenguaje Natural</div>
+                        <div class="choice">❌ Solo Machine Learning</div>
+                        <div class="choice">❌ Solo Deep Learning</div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="features">
+                <div class="feature">
+                    <h3>🎯 Objetivos de Aprendizaje</h3>
+                    <p>Comprender los conceptos fundamentales de la IA y reconocer ejemplos prácticos como ChatGPT.</p>
+                </div>
+                <div class="feature">
+                    <h3>📱 Compatibilidad</h3>
+                    <p>Funciona en todos los dispositivos: desktop, tablet y móvil. Totalmente responsive.</p>
+                </div>
+                <div class="feature">
+                    <h3>🌍 Accesibilidad</h3>
+                    <p>Incluye subtítulos en español y cumple con estándares de accesibilidad web.</p>
+                </div>
+                <div class="feature">
+                    <h3>📊 Seguimiento</h3>
+                    <p>Captura datos de participación, respuestas y tiempo de visualización para análisis.</p>
+                </div>
+            </div>
+
+            <div class="download-section">
+                <h2>📥 Descargar Recurso H5P</h2>
+                <p>El archivo está listo para subir a tu plataforma Moodle</p>
+                <a href="introduccion_ia.h5p" class="download-btn" download>
+                    📁 Descargar introduccion_ia.h5p
+                </a>
+                <a href="INSTRUCCIONES_MOODLE.md" class="download-btn" download>
+                    📋 Ver Instrucciones de Instalación
+                </a>
+            </div>
+
+            <div style="background: #f8f9fa; padding: 20px; border-radius: 8px; margin: 30px 0;">
+                <h3>🚀 Instalación Rápida en Moodle</h3>
+                <ol>
+                    <li>Accede a tu curso de Moodle</li>
+                    <li>Activa la edición</li>
+                    <li>Selecciona "Agregar una actividad o recurso"</li>
+                    <li>Elige "Contenido interactivo H5P"</li>
+                    <li>Sube el archivo <code>introduccion_ia.h5p</code></li>
+                    <li>Configura las opciones de visualización</li>
+                    <li>Guarda y muestra</li>
+                </ol>
+            </div>
+        </div>
+
+        <div class="footer">
+            <p>🎓 Recurso educativo creado para cursos de Inteligencia Artificial</p>
+            <p>Compatible con Moodle 3.5+ | Plugin H5P requerido</p>
+        </div>
+    </div>
+
+    <script>
+        // Simular interacción con las preguntas
+        document.querySelectorAll('.choice').forEach(choice => {
+            choice.addEventListener('click', function() {
+                // Remover clases anteriores
+                this.parentElement.querySelectorAll('.choice').forEach(c => {
+                    c.classList.remove('correct', 'incorrect');
+                });
+                
+                // Agregar clase según si es correcta o no
+                if (this.classList.contains('correct')) {
+                    this.classList.add('correct');
+                } else {
+                    this.classList.add('incorrect');
+                }
+            });
+        });
+    </script>
+</body>
+</html>

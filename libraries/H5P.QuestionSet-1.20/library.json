@@ -1,0 +1,55 @@
+{
+  "title": "Question Set",
+  "majorVersion": 1,
+  "minorVersion": 20,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.QuestionSet",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/question-set.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/question-set.css"
+    }
+  ],
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.SingleChoiceSet",
+      "majorVersion": 1,
+      "minorVersion": 11
+    }
+  ],
+  "semantics": [
+    {
+      "name": "questions",
+      "type": "list",
+      "label": "Questions",
+      "entity": "question",
+      "importance": "high",
+      "field": {
+        "name": "question",
+        "type": "library",
+        "label": "Question",
+        "options": [
+          "H5P.SingleChoiceSet"
+        ]
+      }
+    },
+    {
+      "name": "intro",
+      "type": "text",
+      "label": "Introduction text",
+      "importance": "medium"
+    },
+    {
+      "name": "outro",
+      "type": "text",
+      "label": "Outro text",
+      "importance": "medium"
+    }
+  ]
+}

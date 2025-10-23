@@ -1,0 +1,55 @@
+{
+  "title": "Summary",
+  "majorVersion": 1,
+  "minorVersion": 10,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.Summary",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/summary.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/summary.css"
+    }
+  ],
+  "semantics": [
+    {
+      "name": "intro",
+      "type": "text",
+      "label": "Introduction text",
+      "importance": "high"
+    },
+    {
+      "name": "summaries",
+      "type": "list",
+      "label": "Summaries",
+      "entity": "summary",
+      "importance": "high",
+      "field": {
+        "name": "summary",
+        "type": "group",
+        "fields": [
+          {
+            "name": "statement",
+            "type": "text",
+            "label": "Statement",
+            "importance": "high"
+          },
+          {
+            "name": "subContent",
+            "type": "library",
+            "label": "Sub content",
+            "options": [
+              "H5P.Text"
+            ],
+            "importance": "medium"
+          }
+        ]
+      }
+    }
+  ]
+}

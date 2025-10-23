@@ -1,0 +1,143 @@
+.h5p-single-choice-set {
+  font-family: Arial, sans-serif;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.h5p-question {
+  font-size: 18px;
+  font-weight: bold;
+  margin-bottom: 20px;
+  color: #333;
+  line-height: 1.4;
+}
+
+.h5p-choices {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.h5p-choice {
+  background: #f8f9fa;
+  border: 2px solid #e9ecef;
+  border-radius: 8px;
+  padding: 15px 20px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  font-size: 16px;
+  position: relative;
+  overflow: hidden;
+}
+
+.h5p-choice:hover {
+  background: #e9ecef;
+  border-color: #007bff;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.h5p-choice.correct {
+  background: #d4edda;
+  border-color: #28a745;
+  color: #155724;
+  animation: correctPulse 0.6s ease-out;
+}
+
+.h5p-choice.incorrect {
+  background: #f8d7da;
+  border-color: #dc3545;
+  color: #721c24;
+  animation: incorrectShake 0.6s ease-out;
+}
+
+.h5p-choice.correct-answer {
+  background: #d1ecf1;
+  border-color: #17a2b8;
+  color: #0c5460;
+  animation: correctAnswerGlow 0.6s ease-out;
+}
+
+@keyframes correctPulse {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.05);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes incorrectShake {
+  0%, 100% {
+    transform: translateX(0);
+  }
+  25% {
+    transform: translateX(-5px);
+  }
+  75% {
+    transform: translateX(5px);
+  }
+}
+
+@keyframes correctAnswerGlow {
+  0% {
+    box-shadow: 0 0 0 rgba(23, 162, 184, 0.4);
+  }
+  50% {
+    box-shadow: 0 0 20px rgba(23, 162, 184, 0.6);
+  }
+  100% {
+    box-shadow: 0 0 0 rgba(23, 162, 184, 0.4);
+  }
+}
+
+.h5p-feedback {
+  margin-top: 15px;
+  padding: 12px 16px;
+  border-radius: 6px;
+  font-weight: bold;
+  text-align: center;
+  animation: fadeIn 0.3s ease-out;
+}
+
+.h5p-feedback.success {
+  background: #d4edda;
+  color: #155724;
+  border: 1px solid #c3e6cb;
+}
+
+.h5p-feedback.error {
+  background: #f8d7da;
+  color: #721c24;
+  border: 1px solid #f5c6cb;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+    transform: translateY(-10px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Responsive design */
+@media (max-width: 768px) {
+  .h5p-single-choice-set {
+    padding: 0 10px;
+  }
+  
+  .h5p-question {
+    font-size: 16px;
+  }
+  
+  .h5p-choice {
+    font-size: 14px;
+    padding: 12px 16px;
+  }
+}

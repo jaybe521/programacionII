@@ -1,0 +1,71 @@
+{
+  "title": "Interactive Video",
+  "majorVersion": 1,
+  "minorVersion": 22,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.InteractiveVideo",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/interactive-video.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/interactive-video.css"
+    }
+  ],
+  "preloadedDependencies": [
+    {
+      "machineName": "H5P.Video",
+      "majorVersion": 1,
+      "minorVersion": 5
+    },
+    {
+      "machineName": "H5P.QuestionSet",
+      "majorVersion": 1,
+      "minorVersion": 20
+    }
+  ],
+  "editorDependencies": [
+    {
+      "machineName": "H5PEditor.InteractiveVideo",
+      "majorVersion": 1,
+      "minorVersion": 22
+    }
+  ],
+  "semantics": [
+    {
+      "name": "video",
+      "type": "video",
+      "label": "Video",
+      "importance": "high"
+    },
+    {
+      "name": "interactions",
+      "type": "list",
+      "label": "Interactions",
+      "entity": "interaction",
+      "importance": "high"
+    },
+    {
+      "name": "summary",
+      "type": "group",
+      "label": "Summary",
+      "importance": "low",
+      "fields": [
+        {
+          "name": "task",
+          "type": "library",
+          "label": "Summary task",
+          "description": "Choose the type of task to use in the summary.",
+          "options": [
+            "H5P.Summary"
+          ],
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

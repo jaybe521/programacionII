@@ -1,0 +1,59 @@
+{
+  "title": "Interactive Video Editor",
+  "majorVersion": 1,
+  "minorVersion": 22,
+  "patchVersion": 0,
+  "runnable": 0,
+  "machineName": "H5PEditor.InteractiveVideo",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/interactive-video-editor.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/interactive-video-editor.css"
+    }
+  ],
+  "preloadedDependencies": [
+    {
+      "machineName": "H5PEditor.Video",
+      "majorVersion": 1,
+      "minorVersion": 0
+    }
+  ],
+  "semantics": [
+    {
+      "name": "video",
+      "type": "video",
+      "label": "Video",
+      "importance": "high"
+    },
+    {
+      "name": "interactions",
+      "type": "list",
+      "label": "Interactions",
+      "entity": "interaction",
+      "importance": "high"
+    },
+    {
+      "name": "summary",
+      "type": "group",
+      "label": "Summary",
+      "importance": "low",
+      "fields": [
+        {
+          "name": "task",
+          "type": "library",
+          "label": "Summary task",
+          "description": "Choose the type of task to use in the summary.",
+          "options": [
+            "H5P.Summary"
+          ],
+          "optional": true
+        }
+      ]
+    }
+  ]
+}

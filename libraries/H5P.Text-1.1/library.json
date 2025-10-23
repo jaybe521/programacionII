@@ -1,0 +1,27 @@
+{
+  "title": "Text",
+  "majorVersion": 1,
+  "minorVersion": 1,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.Text",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/text.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/text.css"
+    }
+  ],
+  "semantics": [
+    {
+      "name": "text",
+      "type": "text",
+      "label": "Text",
+      "importance": "high"
+    }
+  ]
+}

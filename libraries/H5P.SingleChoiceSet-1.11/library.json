@@ -1,0 +1,78 @@
+{
+  "title": "Single Choice Set",
+  "majorVersion": 1,
+  "minorVersion": 11,
+  "patchVersion": 0,
+  "runnable": 1,
+  "machineName": "H5P.SingleChoiceSet",
+  "author": "Joubel",
+  "preloadedJs": [
+    {
+      "path": "scripts/single-choice-set.js"
+    }
+  ],
+  "preloadedCss": [
+    {
+      "path": "styles/single-choice-set.css"
+    }
+  ],
+  "semantics": [
+    {
+      "name": "choices",
+      "type": "list",
+      "label": "Choices",
+      "entity": "choice",
+      "importance": "high",
+      "field": {
+        "name": "choice",
+        "type": "group",
+        "fields": [
+          {
+            "name": "text",
+            "type": "text",
+            "label": "Text",
+            "importance": "high"
+          },
+          {
+            "name": "correct",
+            "type": "boolean",
+            "label": "Correct",
+            "importance": "high"
+          }
+        ]
+      }
+    },
+    {
+      "name": "question",
+      "type": "text",
+      "label": "Question",
+      "importance": "high"
+    },
+    {
+      "name": "behaviour",
+      "type": "group",
+      "label": "Behaviour",
+      "importance": "low",
+      "fields": [
+        {
+          "name": "timeout",
+          "type": "number",
+          "label": "Timeout (seconds)",
+          "default": 30
+        },
+        {
+          "name": "showSolutionsMessage",
+          "type": "text",
+          "label": "Show solutions message",
+          "default": "Show solution"
+        },
+        {
+          "name": "retry",
+          "type": "boolean",
+          "label": "Allow retry",
+          "default": true
+        }
+      ]
+    }
+  ]
+}
